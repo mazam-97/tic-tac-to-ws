@@ -9,9 +9,12 @@
     "dev": "npx ts-node server.ts"
   },
   "dependencies": {
+    "dotenv": "^17.2.3",
+    "jsonwebtoken": "^9.0.3",
     "ws": "^8.16.0"
   },
   "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^20.10.0",
     "@types/ws": "^8.5.10",
     "ts-node": "^10.9.2",
